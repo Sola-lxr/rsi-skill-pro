@@ -1,0 +1,14 @@
+{
+  "planned": "2091b9dd5c3386ba42d18d68176446c8610a9d08505638d2b47a9dbe0a53d146",
+  "versions": {
+    "textarena": "0.7.4",
+    "vllm": "0.10.2",
+    "torch": "2.8.0",
+    "transformers": "4.55.4",
+    "sentence-transformers": "5.1.0"
+  },
+  "jobs": 480,
+  "unique": 32,
+  "excluded": 248,
+  "all_full_maintenance_verified": true
+}

@@ -1,0 +1,158 @@
+{
+  "files_verified": 523,
+  "M": {
+    "n_groups": 24,
+    "rank_changes": 11,
+    "switch_but_reject_both": 8,
+    "changed_gate": 6,
+    "decision": {
+      "same": 17,
+      "add": 6,
+      "switch": 1
+    },
+    "matched_parent_agreement": 23,
+    "changes_parent_also_positive": 6,
+    "new_all_positive": 5,
+    "single_public_pair_among_changes": 3,
+    "seed1": {
+      "n": 32,
+      "mean": 0.109375,
+      "ci95": [
+        0.0234375,
+        0.19921875
+      ],
+      "W": 16,
+      "T": 9,
+      "L": 7
+    },
+    "seed2": {
+      "n": 32,
+      "mean": 0.0078125,
+      "ci95": [
+        -0.01171875,
+        0.03515625
+      ],
+      "W": 1,
+      "T": 30,
+      "L": 1
+    },
+    "combined": {
+      "n": 32,
+      "mean": 0.05859375,
+      "ci95": [
+        0.01171875,
+        0.111328125
+      ],
+      "W": 16,
+      "T": 9,
+      "L": 7
+    },
+    "shared_wins": 1,
+    "arms": {
+      "A": {
+        "reward": 0.421875,
+        "solved": 1,
+        "cases_using_new": 0
+      },
+      "B": {
+        "reward": 0.40234375,
+        "solved": 1,
+        "cases_using_new": 0
+      },
+      "C1": {
+        "reward": 0.51171875,
+        "solved": 2,
+        "cases_using_new": 32
+      },
+      "C2": {
+        "reward": 0.41015625,
+        "solved": 1,
+        "cases_using_new": 6
+      }
+    },
+    "zero_black": {
+      "n": 17,
+      "consistent2": 17,
+      "total_delta": 2.75
+    },
+    "has_black": {
+      "n": 15,
+      "consistent2": 0,
+      "total_delta": 0.75
+    },
+    "zero_two": {
+      "n": 13,
+      "consistent2": 13,
+      "total_delta": 2.75
+    }
+  },
+  "F": {
+    "n_groups": 9,
+    "rank_changes": 0,
+    "switch_but_reject_both": 0,
+    "changed_gate": 0,
+    "decision": {
+      "same": 9
+    },
+    "matched_parent_agreement": 7,
+    "changes_parent_also_positive": 0,
+    "new_all_positive": 0,
+    "single_public_pair_among_changes": 0,
+    "seed1": {
+      "n": 48,
+      "mean": 0.006944444444444443,
+      "ci95": [
+        -0.04861111111111111,
+        0.0625
+      ],
+      "W": 8,
+      "T": 33,
+      "L": 7
+    },
+    "seed2": {
+      "n": 48,
+      "mean": -0.03125,
+      "ci95": [
+        -0.0625,
+        -0.0034722222222222203
+      ],
+      "W": 2,
+      "T": 39,
+      "L": 7
+    },
+    "combined": {
+      "n": 48,
+      "mean": -0.012152777777777776,
+      "ci95": [
+        -0.05381944444444445,
+        0.02604166666666667
+      ],
+      "W": 8,
+      "T": 31,
+      "L": 9
+    },
+    "shared_wins": 2,
+    "arms": {
+      "A": {
+        "reward": 0.4131944444444444,
+        "solved": 1,
+        "cases_using_new": 0
+      },
+      "B": {
+        "reward": 0.4166666666666667,
+        "solved": 0,
+        "cases_using_new": 0
+      },
+      "C1": {
+        "reward": 0.4236111111111111,
+        "solved": 2,
+        "cases_using_new": 48
+      },
+      "C2": {
+        "reward": 0.3854166666666667,
+        "solved": 0,
+        "cases_using_new": 43
+      }
+    }
+  }
+}
