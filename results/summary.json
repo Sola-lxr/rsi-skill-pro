@@ -1,0 +1,195 @@
+{
+  "primary": {
+    "mean": 0.013671875,
+    "lo": -0.015625,
+    "hi": 0.043619791666666664,
+    "w": 16,
+    "t": 2,
+    "l": 14
+  },
+  "success": {
+    "mean": 0.020833333333333332,
+    "lo": -0.015625,
+    "hi": 0.0625,
+    "w": 4,
+    "t": 27,
+    "l": 1
+  },
+  "evolved": {
+    "mean": 0.0390625,
+    "lo": -0.03515625,
+    "hi": 0.11328125,
+    "w": 16,
+    "t": 6,
+    "l": 10
+  },
+  "wording": {
+    "mean": 0.0234375,
+    "lo": -0.046875,
+    "hi": 0.09375,
+    "w": 13,
+    "t": 8,
+    "l": 11
+  },
+  "full": {
+    "n": 192,
+    "reward": 0.4518229166666667,
+    "wins": 6,
+    "seconds": 926.3785377737368,
+    "tokens": 3960686,
+    "invalid": 422,
+    "steps": 2902
+  },
+  "matched": {
+    "n": 192,
+    "reward": 0.4654947916666667,
+    "wins": 10,
+    "seconds": 1042.7408426632173,
+    "tokens": 4699212,
+    "invalid": 338,
+    "steps": 3234
+  },
+  "C": {
+    "n": 32,
+    "reward": 0.4765625,
+    "wins": 1,
+    "seconds": 193.00355756492354,
+    "tokens": 882422,
+    "invalid": 61,
+    "steps": 582
+  },
+  "B": {
+    "n": 32,
+    "reward": 0.4375,
+    "wins": 1,
+    "seconds": 135.55182620917913,
+    "tokens": 546021,
+    "invalid": 76,
+    "steps": 436
+  },
+  "C_old_steps": {
+    "n": 32,
+    "reward": 0.453125,
+    "wins": 0,
+    "seconds": 176.3994162660092,
+    "tokens": 790562,
+    "invalid": 58,
+    "steps": 540
+  },
+  "rounds": {
+    "M1r3": {
+      "delta": 0.046875,
+      "wins": 2,
+      "baseline_wins": 1,
+      "action_changes": 32,
+      "reward_changes": 26,
+      "M1r3_matched": {
+        "second_status": {
+          "<status>CONTINUE</status>": 32
+        },
+        "first_skill_runs_eight": 32
+      },
+      "M1r3_full": {
+        "second_status": {
+          "<status>DONE</status>": 32
+        },
+        "first_skill_runs_eight": 0
+      }
+    },
+    "M1r5": {
+      "delta": 0.0,
+      "wins": 1,
+      "baseline_wins": 1,
+      "action_changes": 0,
+      "reward_changes": 0,
+      "M1r5_matched": {
+        "second_status": {
+          "<status>DONE</status>": 32
+        },
+        "first_skill_runs_eight": 0
+      },
+      "M1r5_full": {
+        "second_status": {
+          "<status>DONE</status>": 32
+        },
+        "first_skill_runs_eight": 0
+      }
+    },
+    "M1r6": {
+      "delta": 0.0,
+      "wins": 1,
+      "baseline_wins": 1,
+      "action_changes": 1,
+      "reward_changes": 0,
+      "M1r6_matched": {
+        "second_status": {
+          "<status>DONE</status>": 32
+        },
+        "first_skill_runs_eight": 0
+      },
+      "M1r6_full": {
+        "second_status": {
+          "<status>DONE</status>": 32
+        },
+        "first_skill_runs_eight": 0
+      }
+    },
+    "M1r7": {
+      "delta": -0.0078125,
+      "wins": 3,
+      "baseline_wins": 1,
+      "action_changes": 32,
+      "reward_changes": 22,
+      "M1r7_matched": {
+        "second_status": {
+          "<status>CONTINUE</status>": 32
+        },
+        "first_skill_runs_eight": 30
+      },
+      "M1r7_full": {
+        "second_status": {
+          "<status>DONE</status>": 32
+        },
+        "first_skill_runs_eight": 0
+      }
+    },
+    "M2r5": {
+      "delta": 0.0078125,
+      "wins": 1,
+      "baseline_wins": 1,
+      "action_changes": 6,
+      "reward_changes": 2,
+      "M2r5_matched": {
+        "second_status": {
+          "<status>DONE</status>": 32
+        },
+        "first_skill_runs_eight": 0
+      },
+      "M2r5_full": {
+        "second_status": {
+          "<status>DONE</status>": 32
+        },
+        "first_skill_runs_eight": 0
+      }
+    },
+    "M2r6": {
+      "delta": 0.03515625,
+      "wins": 2,
+      "baseline_wins": 1,
+      "action_changes": 32,
+      "reward_changes": 28,
+      "M2r6_matched": {
+        "second_status": {
+          "<status>CONTINUE</status>": 32
+        },
+        "first_skill_runs_eight": 30
+      },
+      "M2r6_full": {
+        "second_status": {
+          "<status>DONE</status>": 32
+        },
+        "first_skill_runs_eight": 0
+      }
+    }
+  }
+}

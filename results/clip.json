@@ -1,0 +1,50 @@
+[
+  {
+    "base": "full120",
+    "variant": "full128",
+    "groups": 24,
+    "candidates": 72,
+    "changed_scores": 72,
+    "changed_top": 0,
+    "changed_acceptance": 0,
+    "changed_decision": 0,
+    "upper_hits_before": 1376,
+    "upper_hits_after": 1315
+  },
+  {
+    "base": "full120",
+    "variant": "adaptive",
+    "groups": 24,
+    "candidates": 72,
+    "changed_scores": 37,
+    "changed_top": 0,
+    "changed_acceptance": 0,
+    "changed_decision": 0,
+    "upper_hits_before": 1376,
+    "upper_hits_after": 1348
+  },
+  {
+    "base": "matched120",
+    "variant": "matched128",
+    "groups": 24,
+    "candidates": 72,
+    "changed_scores": 37,
+    "changed_top": 0,
+    "changed_acceptance": 0,
+    "changed_decision": 0,
+    "upper_hits_before": 157,
+    "upper_hits_after": 129
+  },
+  {
+    "base": "full120",
+    "variant": "matched120",
+    "groups": 24,
+    "candidates": 72,
+    "changed_scores": 72,
+    "changed_top": 11,
+    "changed_acceptance": 6,
+    "changed_decision": 7,
+    "upper_hits_before": 1376,
+    "upper_hits_after": 157
+  }
+]

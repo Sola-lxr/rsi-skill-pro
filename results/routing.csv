@@ -1,0 +1,9 @@
+﻿round,seed,step,old_stop,new_stop,old_req,new_req,old,new,state,first_action_change,old_reward,new_reward,reward_delta,success_delta
+M1r6,971103,10,age,age,12768,12974,<choice>ReActDecision</choice>,<choice>ReActDecision_v1</choice>,bc952b77c7b50cd0c970ff70231cd3fc8f30be1376a4f02cf63156ef2ff96f5d,10,0.75,0.75,0.0,0
+M2r5,971040,10,age,age,4672,4587,<choice>ReActDecision</choice>,<choice>StructuredCoT_v1</choice>,622b8a7c4345abe29eff9304356ea960c98844c217608784fc3d8fa98b9bf6ef,11,0.375,0.375,0.0,0
+M2r5,971049,10,age,age,6224,6581,<choice>ReActDecision</choice>,<choice>StructuredCoT_v1</choice>,e307b1be278b5faa6e28a8c0eb67c747006fe4d2c765b5be04805f9bf87f43d8,0,0.5,0.5,0.0,0
+M2r5,971052,10,age,age,6932,7028,<choice>ReActDecision</choice>,<choice>StructuredCoT_v1</choice>,ed67cdf5c8a9be0adb61284895b380c8ed7c3bb0b599fdeb63d55e255788b9b5,10,0.375,0.375,0.0,0
+M2r5,971061,10,age,age,7479,7279,<choice>ReActDecision</choice>,<choice>StructuredCoT_v1</choice>,0e6e821efd9f3478b08fb74280fbc17b3a4f49403f2f31865cb8e1889f7964a1,10,0.375,0.375,0.0,0
+M2r5,971094,10,age,age,11874,11680,<choice>ReActDecision</choice>,<choice>StructuredCoT_v1</choice>,841884362459a97a06970e0dc344f12de5188d1fe54e82f492830672d51af2e5,10,0.375,0.5,0.125,0
+M2r5,971117,10,age,age,14487,14425,<choice>ReActDecision</choice>,<choice>StructuredCoT_v1</choice>,c95092fea2fbbf2a3c3ce803f5194e8b62371cfe4488b3b934930e10513c3ea8,10,0.375,0.5,0.125,0
+M2r5,971123,10,age,age,15249,14915,<choice>ReActDecision</choice>,<choice>StructuredCoT_v1</choice>,c83f08af14672de71e828ce723bdeacb134335980263ccc4a32c7425aaccf39c,10,0.25,0.25,0.0,0
