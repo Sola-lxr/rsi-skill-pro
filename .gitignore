@@ -21,3 +21,7 @@ venv/
 /models/
 /weights/
 /originals/
+/outputs/
+/checkpoints/
+/data/baseline/
+.pytest_cache/

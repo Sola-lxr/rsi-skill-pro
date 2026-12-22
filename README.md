@@ -34,4 +34,24 @@ python -B verify.py
 
 [结果汇总](results/summary.json)、[逐题奖励差](results/cases.csv)、[选技变化](results/routing.csv)、[裁剪上界对照](results/clip.json)。
 
-本项目基于论文 [Skill-Pro: Learning Reusable Skills from Experience via Non-Parametric PPO for LLM Agents](https://arxiv.org/abs/2602.01869)。
+## 项目结构
+
+| 目录 | 内容 |
+| --- | --- |
+| [rsi_skill_pro](rsi_skill_pro/) | 智能体、技能库、对局执行与离线分析 |
+| [experiments](experiments/) | [技能训练](experiments/training/)与[配对评估](experiments/evaluation/) |
+| [configs](configs/) | 环境配置与上游依赖记录 |
+| [data](data/) | 候选评分数据、对局轨迹和分任务统计 |
+| [results](results/) | 逐题结果、评分对照和推理环境记录 |
+| [tests](tests/) | 回归测试和归档校验 |
+| [docs](docs/) | [实验概览](docs/experiment_summary.pdf)、[复算说明](docs/reproduction.md)和[行为分析](docs/observations.md) |
+
+运行回归测试可检查评分规则、实验数据和选技与终止判断的回放结果。
+
+~~~bash
+python -B -m unittest discover -s tests -v
+~~~
+
+## 相关工作
+
+本项目基于 [Skill-Pro: Learning Reusable Skills from Experience via Non-Parametric PPO for LLM Agents](https://arxiv.org/abs/2602.01869)。上游代码版本与引用信息见[来源说明](docs/upstream.md)。
